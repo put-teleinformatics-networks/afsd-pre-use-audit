@@ -1,16 +1,36 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the technical report and identify the version of the reproducibility artifacts."
-title: "What a Correct Label Can Still Hide: A Pre-Use Audit of the AirForce Security Dataset (AFSD) for Evil Twin Detection"
+message: If you use this work, please cite the technical report and identify the version
+  of the reproducibility artifacts.
+title: 'What a Correct Label Can Still Hide: A Pre-Use Audit of the AirForce Security
+  Dataset (AFSD) for Evil Twin Detection'
 type: software
 authors:
+- family-names: Augustyniak
+  given-names: Piotr
+  affiliation: Poznan University of Technology
+  orcid: https://orcid.org/0009-0005-7726-3399
+version: '1.0'
+license: Apache-2.0
+keywords:
+- Evil Twin
+- Wi-Fi intrusion detection
+- benchmark validity
+- AFSD
+- shortcut learning
+repository-code: https://github.com/put-teleinformatics-networks/afsd-pre-use-audit
+url: https://doi.org/10.5281/zenodo.25764794
+preferred-citation:
+  type: report
+  authors:
   - family-names: Augustyniak
     given-names: Piotr
     affiliation: Poznan University of Technology
-version: "1.0"
-license: Apache-2.0
-keywords:
-  - Evil Twin
-  - Wi-Fi intrusion detection
-  - benchmark validity
-  - AFSD
-  - shortcut learning
+    orcid: https://orcid.org/0009-0005-7726-3399
+  title: 'What a Correct Label Can Still Hide: A Pre-Use Audit of the AirForce Security
+    Dataset (AFSD) for Evil Twin Detection'
+  year: 2026
+  version: '1.0'
+  doi: 10.5281/zenodo.25764794
+  url: https://doi.org/10.5281/zenodo.25764794
+  publisher:
+    name: Zenodo

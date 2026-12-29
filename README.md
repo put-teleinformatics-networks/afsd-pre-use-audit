@@ -4,6 +4,8 @@
 
 Piotr Augustyniak · Poznan University of Technology, Poland
 
+ORCID: [0009-0005-7726-3399](https://orcid.org/0009-0005-7726-3399) · Report DOI: [10.5281/zenodo.25764794](https://doi.org/10.5281/zenodo.25764794)
+
 Scientific and administrative supervision: Piotr Zwierzykowski, professor at Poznan University of Technology.
 
 This repository contains the reproducibility artifacts for the technical report, version 1.0. The audit evaluates the selection and labelling of the distributed AFSD Train and Test files and the generalisation of simple rules and random forests beyond that selected pool. It is not a new detector or a redistribution of the dataset.
@@ -28,7 +30,7 @@ The runner checks all input sizes, SHA-256 digests and the selected software ver
 
 The original software environment was not independently rerun. The verified profile reproduced all three archived results without differences.
 
-See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for scope, assumptions and validation details. The report source candidate is in `report/`.
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for scope, assumptions and validation details. The report source is in [report/AFSD_Audit_v1.0.md](report/AFSD_Audit_v1.0.md). The report and the associated reproducibility package are identified by the report DOI above.
 
 ## Licensing
 
