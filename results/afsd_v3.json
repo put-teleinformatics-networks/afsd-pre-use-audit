@@ -1,0 +1,918 @@
+{
+  "A_columns": {
+    "full": [
+      "frame.encap_type",
+      "frame.len",
+      "frame.number",
+      "frame.time_epoch",
+      "frame.time_relative",
+      "radiotap.channel.freq",
+      "radiotap.datarate",
+      "radiotap.length",
+      "radiotap.mactime",
+      "radiotap.timestamp.ts",
+      "wlan.duration",
+      "wlan.fc.subtype",
+      "wlan_radio.duration",
+      "wlan_radio.channel",
+      "wlan_radio.data_rate",
+      "wlan_radio.end_tsf",
+      "wlan_radio.frequency",
+      "wlan_radio.start_tsf",
+      "wlan_radio.phy",
+      "wlan_radio.timestamp",
+      "wlan.ssid",
+      "wlan.fixed.capabilities.privacy",
+      "wlan.fixed.capabilities",
+      "wlan.fixed.capabilities.radio_measurement"
+    ],
+    "train": [
+      "Unnamed: 0",
+      "frame.encap_type",
+      "frame.len",
+      "frame.number",
+      "frame.time_epoch",
+      "frame.time_relative",
+      "radiotap.channel.freq",
+      "radiotap.datarate",
+      "radiotap.length",
+      "radiotap.mactime",
+      "radiotap.timestamp.ts",
+      "wlan.duration",
+      "wlan.fc.subtype",
+      "wlan_radio.duration",
+      "wlan_radio.channel",
+      "wlan_radio.data_rate",
+      "wlan_radio.end_tsf",
+      "wlan_radio.frequency",
+      "wlan_radio.start_tsf",
+      "wlan_radio.phy",
+      "wlan_radio.timestamp",
+      "wlan.fixed.capabilities.privacy",
+      "wlan.fixed.capabilities.radio_measurement",
+      "Label",
+      "wlan.fixed.capabilities"
+    ],
+    "train_index_column": [
+      "Unnamed: 0"
+    ],
+    "train_index_equals_frame_number": false,
+    "n_features_train_without_index_and_label": 23
+  },
+  "B_selection_rule": {
+    "labeled_frames": 121020,
+    "frames_of_3_ssid": 121020,
+    "frames_of_3_ssid_with_privacy": 121020,
+    "labeled_equals_3_ssid": true,
+    "labeled_equals_3_ssid_with_privacy": true,
+    "labeled_not_in_3_ssid": 0,
+    "3_ssid_not_labeled": 0,
+    "ssid_x_file": {
+      "SSID-B | test": 53556,
+      "SSID-A | train": 39650,
+      "EvilTwin | train": 20860,
+      "EvilTwin | test": 6954
+    },
+    "ssid_of_labeled_outside_targets": {}
+  },
+  "C_transmitter_template": {
+    "ssid|privacy|subtype|cap|frame.len|len_minus_ssid": {
+      "SSID-B | 1.0 | 8 | 3089.0 | 316 | 310.0": 19039,
+      "SSID-B | 1.0 | 5 | 3089.0 | 300 | 294.0": 17607,
+      "SSID-A | 0.0 | 8 | 1025.0 | 145 | 136.0": 16595,
+      "SSID-B | 0.0 | 8 | 1025.0 | 142 | 136.0": 14813,
+      "SSID-A | 1.0 | 8 | 5169.0 | 369 | 360.0": 11215,
+      "EvilTwin | 0.0 | 8 | 1025.0 | 144 | 136.0": 9559,
+      "EvilTwin | 1.0 | 8 | 1041.0 | 317 | 309.0": 9080,
+      "SSID-A | 1.0 | 5 | 5169.0 | 456 | 447.0": 8851,
+      "EvilTwin | 1.0 | 5 | 1041.0 | 414 | 406.0": 8012,
+      "SSID-A | 0.0 | 5 | 1025.0 | 139 | 130.0": 2988,
+      "SSID-B | 0.0 | 5 | 1025.0 | 136 | 130.0": 2097,
+      "EvilTwin | 0.0 | 5 | 1025.0 | 138 | 130.0": 1163,
+      "SSID-A | 0.0 | 0 | 5121.0 | 170 | 161.0": 1
+    },
+    "radio_measurement_bit": {
+      "SSID-B | 1.0 | 0.0": 36646,
+      "SSID-A | 1.0 | 1.0": 20066,
+      "SSID-A | 0.0 | 0.0": 19583,
+      "EvilTwin | 1.0 | 0.0": 17092,
+      "SSID-B | 0.0 | 0.0": 16910,
+      "EvilTwin | 0.0 | 0.0": 10722,
+      "SSID-A | 0.0 | 1.0": 1
+    },
+    "phy_and_rate": {
+      "SSID-B | 1.0 | 4 | 1.0": 36646,
+      "SSID-A | 1.0 | 4 | 1.0": 20066,
+      "SSID-A | 0.0 | 4 | 1.0": 19584,
+      "EvilTwin | 1.0 | 4 | 1.0": 17092,
+      "SSID-B | 0.0 | 4 | 1.0": 16910,
+      "EvilTwin | 0.0 | 4 | 1.0": 10722
+    }
+  },
+  "D_rules": {
+    "universe_rows": 554279,
+    "attack_rows": 47215,
+    "benign_rows_outside_labeled": 433260,
+    "thresholds": {
+      "frame.len": {
+        "threshold": 222.5,
+        "attack_side": "below",
+        "ET_range": [
+          136.0,
+          145.0
+        ],
+        "Normal_range": [
+          300.0,
+          456.0
+        ]
+      },
+      "wlan_radio.duration": {
+        "threshold": 1524.0,
+        "attack_side": "below",
+        "ET_range": [
+          832.0,
+          904.0
+        ],
+        "Normal_range": [
+          2144.0,
+          3392.0
+        ]
+      }
+    },
+    "template_len_minus_ssid_per_subtype": {
+      "5": [
+        130
+      ],
+      "8": [
+        136
+      ]
+    },
+    "template_capabilities_hex": [
+      "0x401"
+    ],
+    "rules_on_full_capture": {
+      "privacy==0": {
+        "TP": 47215,
+        "FP": 109427,
+        "FN": 0,
+        "TN": 397637,
+        "precision": 0.30142,
+        "recall": 1.0,
+        "FPR": 0.21581,
+        "FP_by_ssid_top10": {
+          "Guest-network": 83008,
+          "IoT-light": 22411,
+          "Network-printer": 3614,
+          "Other-005": 306,
+          "Other-003": 88
+        }
+      },
+      "frame.len (prog z Train+Test)": {
+        "TP": 47215,
+        "FP": 26166,
+        "FN": 0,
+        "TN": 480898,
+        "precision": 0.64342,
+        "recall": 1.0,
+        "FPR": 0.0516,
+        "FP_by_ssid_top10": {
+          "IoT-light": 22411,
+          "Network-printer": 3614,
+          "Other-005": 95,
+          "Other-003": 34,
+          "Other-002": 11,
+          "Other-009": 1
+        }
+      },
+      "wlan_radio.duration (prog z Train+Test)": {
+        "TP": 47215,
+        "FP": 395986,
+        "FN": 0,
+        "TN": 111078,
+        "precision": 0.10653,
+        "recall": 1.0,
+        "FPR": 0.78094,
+        "FP_by_ssid_top10": {
+          "Campus-1": 117898,
+          "Campus-2": 84269,
+          "Guest-network": 83008,
+          "Campus-3": 81090,
+          "IoT-light": 22411,
+          "Network-printer": 3614,
+          "Other-008": 3411,
+          "Other-011": 121,
+          "Other-005": 95,
+          "Other-003": 34
+        }
+      },
+      "szablon (len-SSID + Capability)": {
+        "TP": 47215,
+        "FP": 0,
+        "FN": 0,
+        "TN": 507064,
+        "precision": 1.0,
+        "recall": 1.0,
+        "FPR": 0.0,
+        "FP_by_ssid_top10": {}
+      }
+    },
+    "rules_on_labeled_only": {
+      "privacy==0": {
+        "TP": 47215,
+        "FP": 0,
+        "FN": 0,
+        "TN": 73804,
+        "precision": 1.0,
+        "recall": 1.0,
+        "FPR": 0.0
+      },
+      "frame.len (prog z Train+Test)": {
+        "TP": 47215,
+        "FP": 0,
+        "FN": 0,
+        "TN": 73804,
+        "precision": 1.0,
+        "recall": 1.0,
+        "FPR": 0.0
+      },
+      "wlan_radio.duration (prog z Train+Test)": {
+        "TP": 47215,
+        "FP": 0,
+        "FN": 0,
+        "TN": 73804,
+        "precision": 1.0,
+        "recall": 1.0,
+        "FPR": 0.0
+      },
+      "szablon (len-SSID + Capability)": {
+        "TP": 47215,
+        "FP": 0,
+        "FN": 0,
+        "TN": 73804,
+        "precision": 1.0,
+        "recall": 1.0,
+        "FPR": 0.0
+      }
+    },
+    "open_networks_outside_labeled_files": {
+      "Guest-network": {
+        "n": 83008,
+        "frame.len_top": {
+          "269": 61511,
+          "338": 11684,
+          "263": 7941,
+          "332": 1295,
+          "341": 576
+        },
+        "cap_hex": {
+          "0x1001": 69453,
+          "0x1421": 13555
+        },
+        "flagged_by: privacy==0": 1.0,
+        "flagged_by: frame.len (prog z Train+Test)": 0.0,
+        "flagged_by: wlan_radio.duration (prog z Train+Test)": 1.0,
+        "flagged_by: szablon (len-SSID + Capability)": 0.0
+      },
+      "IoT-light": {
+        "n": 22411,
+        "frame.len_top": {
+          "220": 13654,
+          "214": 8757
+        },
+        "cap_hex": {
+          "0x421": 22411
+        },
+        "flagged_by: privacy==0": 1.0,
+        "flagged_by: frame.len (prog z Train+Test)": 1.0,
+        "flagged_by: wlan_radio.duration (prog z Train+Test)": 1.0,
+        "flagged_by: szablon (len-SSID + Capability)": 0.0
+      },
+      "Network-printer": {
+        "n": 3614,
+        "frame.len_top": {
+          "182": 3198,
+          "176": 416
+        },
+        "cap_hex": {
+          "0x421": 3614
+        },
+        "flagged_by: privacy==0": 1.0,
+        "flagged_by: frame.len (prog z Train+Test)": 1.0,
+        "flagged_by: wlan_radio.duration (prog z Train+Test)": 1.0,
+        "flagged_by: szablon (len-SSID + Capability)": 0.0
+      },
+      "Other-005": {
+        "n": 306,
+        "frame.len_top": {
+          "228": 211,
+          "222": 95
+        },
+        "cap_hex": {
+          "0x401": 306
+        },
+        "flagged_by: privacy==0": 1.0,
+        "flagged_by: frame.len (prog z Train+Test)": 0.3105,
+        "flagged_by: wlan_radio.duration (prog z Train+Test)": 0.3105,
+        "flagged_by: szablon (len-SSID + Capability)": 0.0
+      },
+      "Other-003": {
+        "n": 88,
+        "frame.len_top": {
+          "228": 54,
+          "222": 34
+        },
+        "cap_hex": {
+          "0x401": 88
+        },
+        "flagged_by: privacy==0": 1.0,
+        "flagged_by: frame.len (prog z Train+Test)": 0.3864,
+        "flagged_by: wlan_radio.duration (prog z Train+Test)": 0.3864,
+        "flagged_by: szablon (len-SSID + Capability)": 0.0
+      }
+    },
+    "n_open_ssid_outside_labeled_files": 5,
+    "rule_disagreement": {
+      "on_labeled_files": 0.0,
+      "on_benign_outside": 0.91458,
+      "on_open_benign_outside": 1.0
+    }
+  },
+  "E_random_forest": {
+    "V1 wszystkie cechy bez czasu i numeru ramki": {
+      "features": [
+        "frame.len",
+        "radiotap.channel.freq",
+        "radiotap.datarate",
+        "wlan.duration",
+        "wlan.fc.subtype",
+        "wlan_radio.duration",
+        "wlan_radio.channel",
+        "wlan_radio.data_rate",
+        "wlan_radio.phy",
+        "wlan.fixed.capabilities.privacy",
+        "wlan.fixed.capabilities.radio_measurement",
+        "cap"
+      ],
+      "test_file": {
+        "TP": 20154,
+        "FP": 0,
+        "FN": 0,
+        "TN": 40356,
+        "precision": 1.0,
+        "recall": 1.0,
+        "FPR": 0.0
+      },
+      "full_capture": {
+        "TP": 47215,
+        "FP": 26419,
+        "FN": 0,
+        "TN": 480645,
+        "precision": 0.64121,
+        "recall": 1.0,
+        "FPR": 0.0521
+      },
+      "FPR_on_benign_outside": 0.06098,
+      "FPR_on_open_benign_outside": 0.24143,
+      "FPR_by_ssid_top12": {
+        "Campus-1": {
+          "FPR": 0.0,
+          "n": 117898
+        },
+        "Campus-2": {
+          "FPR": 0.0,
+          "n": 84269
+        },
+        "Guest-network": {
+          "FPR": 0.0,
+          "n": 83008
+        },
+        "Campus-3": {
+          "FPR": 0.0,
+          "n": 81090
+        },
+        "IoT-light": {
+          "FPR": 1.0,
+          "n": 22411
+        },
+        "Other-004": {
+          "FPR": 0.0,
+          "n": 7711
+        },
+        "Other-007": {
+          "FPR": 0.0,
+          "n": 7165
+        },
+        "Other-008": {
+          "FPR": 0.0,
+          "n": 3970
+        },
+        "Network-printer": {
+          "FPR": 1.0,
+          "n": 3614
+        },
+        "Other-010": {
+          "FPR": 0.0,
+          "n": 2794
+        },
+        "Other-006": {
+          "FPR": 0.0,
+          "n": 2541
+        },
+        "Other-001": {
+          "FPR": 0.0,
+          "n": 2292
+        }
+      },
+      "importances": {
+        "wlan.fixed.capabilities.privacy": 0.268,
+        "cap": 0.2403,
+        "frame.len": 0.2362,
+        "wlan_radio.duration": 0.1687,
+        "wlan.fixed.capabilities.radio_measurement": 0.0464,
+        "wlan_radio.channel": 0.0227,
+        "radiotap.channel.freq": 0.016,
+        "wlan.fc.subtype": 0.0013,
+        "wlan.duration": 0.0003,
+        "radiotap.datarate": 0.0,
+        "wlan_radio.data_rate": 0.0,
+        "wlan_radio.phy": 0.0
+      }
+    },
+    "V2 bez privacy, Capability, frame.len, duration": {
+      "features": [
+        "radiotap.channel.freq",
+        "radiotap.datarate",
+        "wlan.duration",
+        "wlan.fc.subtype",
+        "wlan_radio.channel",
+        "wlan_radio.data_rate",
+        "wlan_radio.phy"
+      ],
+      "test_file": {
+        "TP": 20003,
+        "FP": 7167,
+        "FN": 151,
+        "TN": 33189,
+        "precision": 0.73622,
+        "recall": 0.99251,
+        "FPR": 0.17759
+      },
+      "full_capture": {
+        "TP": 46745,
+        "FP": 161751,
+        "FN": 470,
+        "TN": 345313,
+        "precision": 0.2242,
+        "recall": 0.99005,
+        "FPR": 0.319
+      },
+      "FPR_on_benign_outside": 0.3477,
+      "FPR_on_open_benign_outside": 0.41999,
+      "FPR_by_ssid_top12": {
+        "Campus-1": {
+          "FPR": 0.2794,
+          "n": 117898
+        },
+        "Campus-2": {
+          "FPR": 0.3882,
+          "n": 84269
+        },
+        "Guest-network": {
+          "FPR": 0.4003,
+          "n": 83008
+        },
+        "Campus-3": {
+          "FPR": 0.4057,
+          "n": 81090
+        },
+        "IoT-light": {
+          "FPR": 0.5677,
+          "n": 22411
+        },
+        "Other-004": {
+          "FPR": 0.0005,
+          "n": 7711
+        },
+        "Other-007": {
+          "FPR": 0.0498,
+          "n": 7165
+        },
+        "Other-008": {
+          "FPR": 0.001,
+          "n": 3970
+        },
+        "Network-printer": {
+          "FPR": 0.003,
+          "n": 3614
+        },
+        "Other-010": {
+          "FPR": 0.0175,
+          "n": 2794
+        },
+        "Other-006": {
+          "FPR": 0.9823,
+          "n": 2541
+        },
+        "Other-001": {
+          "FPR": 0.0,
+          "n": 2292
+        }
+      },
+      "importances": {
+        "wlan_radio.channel": 0.464,
+        "radiotap.channel.freq": 0.4082,
+        "wlan.fc.subtype": 0.0921,
+        "wlan.duration": 0.0356,
+        "radiotap.datarate": 0.0,
+        "wlan_radio.data_rate": 0.0,
+        "wlan_radio.phy": 0.0
+      }
+    }
+  },
+  "F_subtype_ambiguity": {
+    "0": {
+      "n": 1738,
+      "share_with_ssid": 0.0132,
+      "share_with_capability": 0.0138,
+      "len_minus_radiotap_top6": {
+        "84": 339,
+        "38": 302,
+        "80": 147,
+        "469": 72,
+        "440": 58,
+        "150": 38
+      },
+      "phy_top3": {
+        "6": 940,
+        "4": 786,
+        "7": 12
+      }
+    },
+    "1": {
+      "n": 23,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.913,
+      "len_minus_radiotap_top6": {
+        "288": 5,
+        "319": 4,
+        "130": 2,
+        "281": 2,
+        "77": 1,
+        "65": 1
+      },
+      "phy_top3": {
+        "6": 19,
+        "4": 2,
+        "7": 2
+      }
+    },
+    "2": {
+      "n": 42,
+      "share_with_ssid": 0.9048,
+      "share_with_capability": 0.9048,
+      "len_minus_radiotap_top6": {
+        "285": 8,
+        "240": 6,
+        "126": 3,
+        "176": 2,
+        "142": 2,
+        "139": 2
+      },
+      "phy_top3": {
+        "6": 32,
+        "4": 6,
+        "7": 4
+      }
+    },
+    "3": {
+      "n": 13,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.9231,
+      "len_minus_radiotap_top6": {
+        "185": 6,
+        "137": 4,
+        "130": 1,
+        "161": 1,
+        "1314": 1
+      },
+      "phy_top3": {
+        "6": 12,
+        "7": 1
+      }
+    },
+    "4": {
+      "n": 93519,
+      "share_with_ssid": 0.1781,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "28": 50448,
+        "74": 9233,
+        "117": 4765,
+        "87": 3310,
+        "100": 3011,
+        "162": 2467
+      },
+      "phy_top3": {
+        "4": 52020,
+        "6": 41493,
+        "7": 6
+      }
+    },
+    "5": {
+      "n": 136283,
+      "share_with_ssid": 1.0,
+      "share_with_capability": 1.0,
+      "len_minus_radiotap_top6": {
+        "246": 43015,
+        "244": 17646,
+        "243": 9083,
+        "400": 8851,
+        "158": 8757,
+        "358": 8012
+      },
+      "phy_top3": {
+        "6": 75699,
+        "4": 60580,
+        "7": 4
+      }
+    },
+    "6": {
+      "n": 3,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "356": 1,
+        "494": 1,
+        "3777": 1
+      },
+      "phy_top3": {
+        "7": 2,
+        "8": 1
+      }
+    },
+    "7": {
+      "n": 2,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "108": 1,
+        "1925": 1
+      },
+      "phy_top3": {
+        "7": 2
+      }
+    },
+    "8": {
+      "n": 434483,
+      "share_with_ssid": 0.9588,
+      "share_with_capability": 0.9621,
+      "len_minus_radiotap_top6": {
+        "252": 61705,
+        "222": 61533,
+        "213": 61514,
+        "249": 61494,
+        "260": 19042,
+        "89": 16596
+      },
+      "phy_top3": {
+        "6": 296640,
+        "4": 125711,
+        "7": 12127
+      }
+    },
+    "9": {
+      "n": 17397,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "32": 17393,
+        "94": 1,
+        "1118": 1,
+        "1314": 1,
+        "1550": 1
+      },
+      "phy_top3": {
+        "6": 17184,
+        "4": 209,
+        "7": 4
+      }
+    },
+    "10": {
+      "n": 28,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "30": 12,
+        "20": 10,
+        "46": 1,
+        "93": 1,
+        "116": 1,
+        "1118": 1
+      },
+      "phy_top3": {
+        "6": 18,
+        "4": 5,
+        "7": 5
+      }
+    },
+    "11": {
+      "n": 49604,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "20": 48933,
+        "34": 520,
+        "45": 61,
+        "65": 25,
+        "64": 19,
+        "63": 19
+      },
+      "phy_top3": {
+        "6": 41375,
+        "4": 8227,
+        "7": 2
+      }
+    },
+    "12": {
+      "n": 59615,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "14": 49081,
+        "30": 10513,
+        "61": 11,
+        "1486": 3,
+        "106": 1,
+        "214": 1
+      },
+      "phy_top3": {
+        "6": 51415,
+        "4": 8124,
+        "7": 76
+      }
+    },
+    "13": {
+      "n": 56368,
+      "share_with_ssid": 0.0002,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "14": 45498,
+        "329": 3407,
+        "340": 1062,
+        "346": 884,
+        "327": 714,
+        "336": 577
+      },
+      "phy_top3": {
+        "6": 40398,
+        "4": 15966,
+        "7": 4
+      }
+    },
+    "14": {
+      "n": 1238,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "20": 1232,
+        "100": 2,
+        "118": 1,
+        "133": 1,
+        "1592": 1,
+        "2678": 1
+      },
+      "phy_top3": {
+        "4": 652,
+        "6": 580,
+        "7": 4
+      }
+    },
+    "15": {
+      "n": 1,
+      "share_with_ssid": 0.0,
+      "share_with_capability": 0.0,
+      "len_minus_radiotap_top6": {
+        "152": 1
+      },
+      "phy_top3": {
+        "7": 1
+      }
+    }
+  },
+  "G_temporal": {
+    "train_label_changes": {
+      "changes": 11243,
+      "transitions": 60509,
+      "share": 0.1858,
+      "run_duration_mean_s": 0.63,
+      "run_duration_max_s": 5.632
+    },
+    "open_vs_encrypted_presence": {
+      "EvilTwin": {
+        "minutes_both": 180,
+        "minutes_only_open": 0,
+        "minutes_only_encrypted": 0,
+        "open": {
+          "n": 10722,
+          "t_first_s": 0.6,
+          "t_last_s": 10754.5,
+          "channels": {
+            "1": 8007,
+            "2": 2285,
+            "7": 370,
+            "3": 30,
+            "6": 15,
+            "5": 10
+          }
+        },
+        "encrypted": {
+          "n": 17092,
+          "t_first_s": 0.1,
+          "t_last_s": 10753.8,
+          "channels": {
+            "6": 9478,
+            "5": 6085,
+            "7": 880,
+            "2": 360,
+            "1": 82,
+            "3": 47
+          }
+        }
+      },
+      "SSID-B": {
+        "minutes_both": 180,
+        "minutes_only_open": 0,
+        "minutes_only_encrypted": 0,
+        "open": {
+          "n": 16910,
+          "t_first_s": 0.8,
+          "t_last_s": 10755.4,
+          "channels": {
+            "8": 8418,
+            "7": 4568,
+            "9": 3791,
+            "6": 47,
+            "5": 40,
+            "10": 24
+          }
+        },
+        "encrypted": {
+          "n": 36646,
+          "t_first_s": 1.3,
+          "t_last_s": 10755.3,
+          "channels": {
+            "3": 16854,
+            "2": 11880,
+            "10": 6817,
+            "9": 369,
+            "6": 274,
+            "1": 179
+          }
+        }
+      },
+      "SSID-A": {
+        "minutes_both": 180,
+        "minutes_only_open": 0,
+        "minutes_only_encrypted": 0,
+        "open": {
+          "n": 19584,
+          "t_first_s": 0.8,
+          "t_last_s": 10755.6,
+          "channels": {
+            "8": 8682,
+            "9": 5540,
+            "7": 5085,
+            "12": 92,
+            "6": 74,
+            "5": 52
+          }
+        },
+        "encrypted": {
+          "n": 20066,
+          "t_first_s": 1.5,
+          "t_last_s": 10753.4,
+          "channels": {
+            "11": 11017,
+            "12": 3158,
+            "8": 2657,
+            "10": 2034,
+            "9": 586,
+            "7": 379
+          }
+        }
+      }
+    },
+    "capture_span_s": 10755.6
+  },
+  "H_eviltwin_split": {
+    "file_x_label": {
+      "train | Normal": 13382,
+      "train | Evil_Twin": 7478,
+      "test | Normal": 3710,
+      "test | Evil_Twin": 3244
+    },
+    "share_train": 0.75,
+    "adjacent_frames_in_different_files": 0.0,
+    "expected_if_random_split": 0.375
+  }
+}

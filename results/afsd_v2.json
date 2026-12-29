@@ -1,0 +1,186 @@
+{
+  "rows": {
+    "train": 60510,
+    "test": 60510,
+    "full": 850357
+  },
+  "full_frame_number_unique": true,
+  "train_test_frame_number_overlap": 0,
+  "train_test_identical_rows": 0,
+  "train": {
+    "matched_in_full": 60510,
+    "time_consistent_with_full": 60510,
+    "frame_number_range_per_label": {
+      "Evil_Twin": [
+        98,
+        850366
+      ],
+      "Normal": [
+        17,
+        850222
+      ]
+    },
+    "label_x_ssid": {
+      "('Normal', 'SSID-A')": 20066,
+      "('Evil_Twin', 'SSID-A')": 19584,
+      "('Normal', 'EvilTwin')": 13382,
+      "('Evil_Twin', 'EvilTwin')": 7478
+    },
+    "label_x_privacy": {
+      "('Evil_Twin', 0.0)": 27062,
+      "('Normal', 1.0)": 33448
+    },
+    "label_x_subtype": {
+      "('Evil_Twin', 0)": 1,
+      "('Evil_Twin', 5)": 3867,
+      "('Evil_Twin', 8)": 23194,
+      "('Normal', 5)": 15491,
+      "('Normal', 8)": 17957
+    },
+    "label_x_frame_len": {
+      "('Evil_Twin', 138)": 879,
+      "('Evil_Twin', 139)": 2988,
+      "('Evil_Twin', 144)": 6599,
+      "('Evil_Twin', 145)": 16595,
+      "('Evil_Twin', 170)": 1,
+      "('Normal', 317)": 6742,
+      "('Normal', 369)": 11215,
+      "('Normal', 414)": 6640,
+      "('Normal', 456)": 8851
+    },
+    "label_x_capabilities": {
+      "('Evil_Twin', 1025)": 27061,
+      "('Evil_Twin', 5121)": 1,
+      "('Normal', 1041)": 13382,
+      "('Normal', 5169)": 20066
+    }
+  },
+  "test": {
+    "matched_in_full": 60510,
+    "time_consistent_with_full": 60510,
+    "frame_number_range_per_label": {
+      "Evil_Twin": [
+        155,
+        850361
+      ],
+      "Normal": [
+        160,
+        850360
+      ]
+    },
+    "label_x_ssid": {
+      "('Normal', 'SSID-B')": 36646,
+      "('Evil_Twin', 'SSID-B')": 16910,
+      "('Normal', 'EvilTwin')": 3710,
+      "('Evil_Twin', 'EvilTwin')": 3244
+    },
+    "label_x_privacy": {
+      "('Evil_Twin', 0.0)": 20154,
+      "('Normal', 1.0)": 40356
+    },
+    "label_x_subtype": {
+      "('Evil_Twin', 5)": 2381,
+      "('Evil_Twin', 8)": 17773,
+      "('Normal', 5)": 18979,
+      "('Normal', 8)": 21377
+    },
+    "label_x_frame_len": {
+      "('Evil_Twin', 136)": 2097,
+      "('Evil_Twin', 138)": 284,
+      "('Evil_Twin', 142)": 14813,
+      "('Evil_Twin', 144)": 2960,
+      "('Normal', 300)": 17607,
+      "('Normal', 316)": 19039,
+      "('Normal', 317)": 2338,
+      "('Normal', 414)": 1372
+    },
+    "label_x_capabilities": {
+      "('Evil_Twin', 1025)": 20154,
+      "('Normal', 1041)": 3710,
+      "('Normal', 3089)": 36646
+    }
+  },
+  "full_ssid_top": {
+    "Campus-1": 117898,
+    "Campus-2": 90139,
+    "Guest-network": 83234,
+    "Campus-3": 81584,
+    "SSID-B": 53556,
+    "SSID-A": 39650,
+    "EvilTwin": 27814,
+    "IoT-light": 22411,
+    "Other-007": 7711,
+    "Other-012": 7171,
+    "Other-017": 3971,
+    "Network-printer": 3614,
+    "Other-021": 2803,
+    "Other-011": 2553,
+    "Other-005": 2292,
+    "Other-014": 1990,
+    "Other-008": 1733,
+    "Other-016": 1637,
+    "Other-001": 1260,
+    "Other-004": 1011,
+    "Other-023": 930,
+    "Other-022": 912,
+    "Other-024": 909,
+    "Other-015": 863,
+    "Other-018": 766,
+    "Other-010": 691,
+    "Other-006": 670,
+    "Other-003": 643,
+    "Other-019": 498,
+    "Other-020": 497
+  },
+  "full_subtype": {
+    "8": 434483,
+    "5": 136283,
+    "4": 93519,
+    "12": 59615,
+    "13": 56368,
+    "11": 49604,
+    "9": 17397,
+    "0": 1738,
+    "14": 1238,
+    "2": 42,
+    "10": 28,
+    "1": 23,
+    "3": 13,
+    "6": 3,
+    "7": 2,
+    "15": 1
+  },
+  "full_ssid_x_privacy_top": {
+    "('Campus-1', 1.0)": 117898,
+    "('Campus-2', 1.0)": 84309,
+    "('Guest-network', 0.0)": 83017,
+    "('Campus-3', 1.0)": 81095,
+    "('SSID-B', 1.0)": 36646,
+    "('IoT-light', 0.0)": 22411,
+    "('SSID-A', 1.0)": 20066,
+    "('SSID-A', 0.0)": 19584,
+    "('EvilTwin', 1.0)": 17092,
+    "('SSID-B', 0.0)": 16910,
+    "('EvilTwin', 0.0)": 10722,
+    "('Other-007', 1.0)": 7711,
+    "('Other-012', 1.0)": 7165,
+    "('Other-017', 1.0)": 3970,
+    "('Network-printer', 0.0)": 3614,
+    "('Other-021', 1.0)": 2796,
+    "('Other-011', 1.0)": 2541,
+    "('Other-005', 1.0)": 2292,
+    "('Other-008', 1.0)": 1729,
+    "('Other-001', 1.0)": 1260,
+    "('Other-004', 1.0)": 985,
+    "('Other-023', 1.0)": 924,
+    "('Other-024', 1.0)": 905,
+    "('Other-018', 1.0)": 766,
+    "('Other-010', 1.0)": 691,
+    "('Other-006', 1.0)": 670,
+    "('Other-003', 1.0)": 643,
+    "('Other-013', 1.0)": 450,
+    "('Other-002', 1.0)": 418,
+    "('Other-009', 1.0)": 374
+  },
+  "full_time_span_s": 10755.59350681305
+}

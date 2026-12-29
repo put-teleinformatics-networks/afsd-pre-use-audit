@@ -1,0 +1,464 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "n_estimators": 100,
+  "variants": {
+    "V1_all_12_features": {
+      "features": [
+        "frame.len",
+        "radiotap.channel.freq",
+        "radiotap.datarate",
+        "wlan.duration",
+        "wlan.fc.subtype",
+        "wlan_radio.duration",
+        "wlan_radio.channel",
+        "wlan_radio.data_rate",
+        "wlan_radio.phy",
+        "wlan.fixed.capabilities.privacy",
+        "wlan.fixed.capabilities.radio_measurement",
+        "cap"
+      ],
+      "per_seed": [
+        {
+          "seed": 0,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.6412119401,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.0609772423,
+          "FPR Guest-network": 0.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        },
+        {
+          "seed": 1,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.6412119401,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.0609772423,
+          "FPR Guest-network": 0.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        },
+        {
+          "seed": 2,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.6412119401,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.0609772423,
+          "FPR Guest-network": 0.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        },
+        {
+          "seed": 3,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.6412119401,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.0609772423,
+          "FPR Guest-network": 0.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        },
+        {
+          "seed": 4,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.64110746,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.0610049393,
+          "FPR Guest-network": 0.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        },
+        {
+          "seed": 5,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.6412119401,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.0609772423,
+          "FPR Guest-network": 0.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        },
+        {
+          "seed": 6,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.6412119401,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.0609772423,
+          "FPR Guest-network": 0.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        },
+        {
+          "seed": 7,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.6412119401,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.0609772423,
+          "FPR Guest-network": 0.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        },
+        {
+          "seed": 8,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.6412119401,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.0609772423,
+          "FPR Guest-network": 0.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        },
+        {
+          "seed": 9,
+          "test_precision": 1.0,
+          "test_recall": 1.0,
+          "full_precision": 0.3014005566,
+          "full_recall": 1.0,
+          "FPR_unlabelled": 0.252589669,
+          "FPR Guest-network": 1.0,
+          "FPR IoT-light": 1.0,
+          "FPR Network-printer": 1.0,
+          "FPR Campus-1": 0.0,
+          "FPR Campus-2": 0.0,
+          "FPR Campus-3": 0.0
+        }
+      ],
+      "summary": {
+        "test_precision": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "test_recall": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "full_precision": {
+          "mean": 0.6072203538,
+          "std": 0.1074541286,
+          "min": 0.3014005566,
+          "max": 0.6412119401
+        },
+        "full_recall": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "FPR_unlabelled": {
+          "mean": 0.0801412547,
+          "std": 0.0605921971,
+          "min": 0.0609772423,
+          "max": 0.252589669
+        },
+        "FPR Guest-network": {
+          "mean": 0.1,
+          "std": 0.316227766,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "FPR IoT-light": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "FPR Network-printer": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "FPR Campus-1": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "FPR Campus-2": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "FPR Campus-3": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      }
+    },
+    "V2_without_5_separating_fields": {
+      "features": [
+        "radiotap.channel.freq",
+        "radiotap.datarate",
+        "wlan.duration",
+        "wlan.fc.subtype",
+        "wlan_radio.channel",
+        "wlan_radio.data_rate",
+        "wlan_radio.phy"
+      ],
+      "per_seed": [
+        {
+          "seed": 0,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        },
+        {
+          "seed": 1,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        },
+        {
+          "seed": 2,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        },
+        {
+          "seed": 3,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        },
+        {
+          "seed": 4,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        },
+        {
+          "seed": 5,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        },
+        {
+          "seed": 6,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        },
+        {
+          "seed": 7,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        },
+        {
+          "seed": 8,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        },
+        {
+          "seed": 9,
+          "test_precision": 0.7362164152,
+          "test_recall": 0.9925076908,
+          "full_precision": 0.2242009439,
+          "full_recall": 0.9900455364,
+          "FPR_unlabelled": 0.3476988413,
+          "FPR Guest-network": 0.4002626253,
+          "FPR IoT-light": 0.5676676632,
+          "FPR Network-printer": 0.0030437189,
+          "FPR Campus-1": 0.2794025344,
+          "FPR Campus-2": 0.3881973205,
+          "FPR Campus-3": 0.4057467012
+        }
+      ],
+      "summary": {
+        "test_precision": {
+          "mean": 0.7362164152,
+          "std": 1.170277823e-16,
+          "min": 0.7362164152,
+          "max": 0.7362164152
+        },
+        "test_recall": {
+          "mean": 0.9925076908,
+          "std": 1.170277823e-16,
+          "min": 0.9925076908,
+          "max": 0.9925076908
+        },
+        "full_precision": {
+          "mean": 0.2242009439,
+          "std": 2.925694557e-17,
+          "min": 0.2242009439,
+          "max": 0.2242009439
+        },
+        "full_recall": {
+          "mean": 0.9900455364,
+          "std": 1.170277823e-16,
+          "min": 0.9900455364,
+          "max": 0.9900455364
+        },
+        "FPR_unlabelled": {
+          "mean": 0.3476988413,
+          "std": 0.0,
+          "min": 0.3476988413,
+          "max": 0.3476988413
+        },
+        "FPR Guest-network": {
+          "mean": 0.4002626253,
+          "std": 0.0,
+          "min": 0.4002626253,
+          "max": 0.4002626253
+        },
+        "FPR IoT-light": {
+          "mean": 0.5676676632,
+          "std": 0.0,
+          "min": 0.5676676632,
+          "max": 0.5676676632
+        },
+        "FPR Network-printer": {
+          "mean": 0.0030437189,
+          "std": 4.571397746e-19,
+          "min": 0.0030437189,
+          "max": 0.0030437189
+        },
+        "FPR Campus-1": {
+          "mean": 0.2794025344,
+          "std": 5.851389114e-17,
+          "min": 0.2794025344,
+          "max": 0.2794025344
+        },
+        "FPR Campus-2": {
+          "mean": 0.3881973205,
+          "std": 0.0,
+          "min": 0.3881973205,
+          "max": 0.3881973205
+        },
+        "FPR Campus-3": {
+          "mean": 0.4057467012,
+          "std": 5.851389114e-17,
+          "min": 0.4057467012,
+          "max": 0.4057467012
+        }
+      }
+    }
+  }
+}
