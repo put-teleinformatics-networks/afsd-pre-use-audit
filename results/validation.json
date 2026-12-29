@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "environment_profile": "verified",
+  "environment": {
+    "Python": "3.12.16",
+    "scikit-learn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "reported_environment_reproduced": false,
+  "per_result": {
+    "afsd_v2.json": {
+      "status": "PASS",
+      "difference_count": 0
+    },
+    "afsd_v3.json": {
+      "status": "PASS",
+      "difference_count": 0
+    },
+    "afsd_rf_seeds.json": {
+      "status": "PASS",
+      "difference_count": 0
+    }
+  },
+  "input_sha256": {
+    "AirForce_Dataset.csv": "17A0102AB9D26851C8ED54225ED562668412E50DE8835F2CA6AAECFFB544996C",
+    "AirForceTrain.csv": "885592E4A54BB037C86281FFD02114377E3CD027A69F4787AA3595333470F012",
+    "AirForceTest.csv": "6E9FFC92D918416336CACF0900CAD223E5B08593C974DAB36603887FA885AE65"
+  },
+  "differences": []
+}
