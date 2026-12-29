@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the technical report and identify the version of the reproducibility artifacts."
+title: "What a Correct Label Can Still Hide: A Pre-Use Audit of the AirForce Security Dataset (AFSD) for Evil Twin Detection"
+type: software
+authors:
+  - family-names: Augustyniak
+    given-names: Piotr
+    affiliation: Poznan University of Technology
+version: "1.0"
+license: Apache-2.0
+keywords:
+  - Evil Twin
+  - Wi-Fi intrusion detection
+  - benchmark validity
+  - AFSD
+  - shortcut learning

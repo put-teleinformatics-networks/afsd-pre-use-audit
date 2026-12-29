@@ -1,0 +1,10 @@
+Copyright 2026 Piotr Augustyniak.
+
+The report, documentation and derived numerical results in this repository
+are licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code and tests are licensed separately under Apache-2.0
+(see LICENSE-CODE). The third-party AFSD dataset is not included,
+and no licence to that dataset is granted by this repository.

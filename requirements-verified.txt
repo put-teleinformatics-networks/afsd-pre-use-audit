@@ -1,0 +1,4 @@
+# Core versions used in the independent Linux validation (Python 3.12.16)
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
