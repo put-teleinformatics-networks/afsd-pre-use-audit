@@ -4,6 +4,12 @@ Technical report · Version 1.0 · 29 December 2026 · Piotr Augustyniak
 
 Poznan University of Technology, Poland
 
+ORCID: [0009-0005-7726-3399](https://orcid.org/0009-0005-7726-3399)
+
+DOI: [10.5281/zenodo.25764794](https://doi.org/10.5281/zenodo.25764794)
+
+Scientific and administrative supervision: Piotr Zwierzykowski, professor at Poznan University of Technology.
+
 Licence: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
 ## Abstract
@@ -265,6 +271,8 @@ For benchmark builders, two low-cost, model-free checks should precede the relea
 - **SSID decoding.** Some non-ASCII SSIDs were decoded with replacement characters. The three labelled SSIDs and the networks named in Finding 5 are unaffected.
 
 ## Reproducibility and data availability
+
+Reproducibility repository: [put-teleinformatics-networks/afsd-pre-use-audit](https://github.com/put-teleinformatics-networks/afsd-pre-use-audit).
 
 The quantitative audit results in this report are produced by three scripts from the three files as distributed. The dataset is not redistributed here; the scripts read files downloaded from IEEE DataPort.
 
